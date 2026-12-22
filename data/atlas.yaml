@@ -1,0 +1,21 @@
+# Settings of the REES atlas. Read by tools/build_atlas.py.
+id: rees
+short: "REES"
+name: "International Workshop on Resiliency in Embedded Electronic Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/REES_atlas
+site: https://atlas-science.github.io/REES_atlas/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at the International Workshop on Resiliency in Embedded Electronic Systems (REES):
+  a workshop on the electronics of cars and machines that goes on working when one of its parts fails. It met with the Embedded Systems Week in Amsterdam in 2015 and with DATE in Lausanne in 2017.
+  It has its own organizers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the programme pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the sessions and session chairs of 2015, and the session chairs of 2017.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  in the list “Show”.

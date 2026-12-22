@@ -1,0 +1,30 @@
+# REES 2017 (2nd REES), held with DATE 2017
+# source: https://past.date-conference.com/date17/conference/workshop-w05 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Keynote Address | 
+@keynote Multi-Layer-Resilience: The Need for Discipline | Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}
+@session Resilient Systems Designs I | 
+Introducing Fault Tolerance to the Regularity-Based Resource Partition Model | Darrell Knape; Albert M. K. Cheng {Albert M. K. Cheng Dblpcxamkcheng}; Yu Li {Yu Li Dblpdexcjjh}
+Architecting Resilient IoT Systems | Kemal A. Delic {Kemal A. Delic Dblphixdfea}; David M. Penkler
+Utilization of Memristor Variability Towards Brain-Inspired Resilient Computing | Rawan Naous {Rawan Naous Dblpihxdhaj}; Khaled Nabil Salama {Khaled Nabil Salama Dblpahxdjfg}
+flexMEDiC: flexible Memory Error Detection by Combined Data Encoding and Duplication | Norman A. Rink {Norman A. Rink Dblpbhhxdhij}; Jerónimo Castrillón {Jerónimo Castrillón Dblpaexfdch}
+@session Invited Industrial Talks - Resilient Systems in Practise | 
+@invited Novel ISO26262 Compliant Architecture for Advanced Driver Assistance Systems | Luc van Dijk {Luc van Dijk Dblpbiexfdja}
+@invited Design-for-Resiliency in Dynamically Power Managed Systems | Liangzhen Lai {Liangzhen Lai Dblpjgxbbceb}
+@session Resilient Systems Design II | 
+Correction of Transient Faults by Rollback with Low Overhead for Microcontrollers | Felix Mühlbauer {Felix Mühlbauer Dblpbcxebhi}; Mario Schölzel {Mario Schölzel Dblpacxfdae}
+Prototyping Resilient Processing Cores in Workcraft | Georgy Lukyanov {Georgy Lukyanov Dblpcbfxdehi}; Alessandro de Gennaro {Alessandro de Gennaro Dblpbhexbbcb}; Andrey Mokhov {Andrey Mokhov Dblpfixdbff}; Paulius Stankaitis {Paulius Stankaitis Dblpbhexbbbh}; Maxim Rykunov {Maxim Rykunov Dblpchxbbbba}
+Increasing the Robustness of Digital Circuits with Ring Oscillator Clocks | Lucas Machado {Lucas Machado Dblphgxhjjf}; Jordi Cortadella {Jordi Cortadella Dblpjixcja}; Antoni Roca Perez {Antoni Roca Perez Dblpffxbjggyb}
+@session Invited Industrial Talks - Resilient Design Tools and Methods | 
+@invited Simultaneous Measurement of Defect Coverage and Tolerance in AMS ICs for ISO26262 | Stephen Sunter {Stephen Sunter Dblpbefxjaih}
+@invited Error Effect Simulation for Automotive using SystemC Virtual Prototypes | Andreas Mauderer {Andreas Mauderer Dblpbbfxifhg}
+@session Fault Injection Automation | 
+An Automatic Injection Framework for Safety Assessements of Embedded Software Binaries | Peer Adelt {Peer Adelt Dblpbjbxgigi}; Bastian Koppelmann {Bastian Koppelmann Dblpbecxhjbg}; Bernd Kleinjohann {Bernd Kleinjohann Dblpaaxchbh}; Johann-Christoph Scheytt {Johann-Christoph Scheytt Dblphhxjej}
+Revisiting Symbolic Software-implemented Fault Injection | Hoang Minh Le {Hoang Minh Le Dblpbaxbgdeyb}; Vladimir Herdt {Vladimir Herdt Dblpbdaxbdhf}; Daniel Große {Daniel Große Dblpgixhfi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Constraining Graph-based Test Case Generation by Fitness Landscaping | Stefan Mueller {Stefan Mueller Dblpcjbxfahf}; Jo Laufenberg {Jo Laufenberg Dblpbghxbgfj}; Joachim Gerlach {Joachim Gerlach Dblpgbxfccf}; Thomas Kropf {Thomas Kropf Dblpijxggde}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+Closing the Gap Between FMEDA, FTA and Simulation Based Fault Injection at System Level | Adam Himmelsbach {Adam Himmelsbach Dblpcaixffff}; Sebastian Reiter {Sebastian Reiter Dblpgexbaejjyd}; Alexander Viehl {Alexander Viehl Dblphgxecia}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+@session Resilient Circuit Analysis | 
+Fault Injection Campaigns in Multi-Domain Virtual Prototypes | Raghavendra Koppak; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Andreas von Schwerin {Andreas von Schwerin Dblpagxibja}
+Workload Dependent Aged Circuit Reliability Analysis | Ajith Sivadasan {Ajith Sivadasan Dblpbhjxdbgh}; Armelle Notin {Armelle Notin Dblpbjjxigbf}; Vincent Huard {Vincent Huard Dblphaxfgch}; Etienne Maurin {Etienne Maurin Dblpbjjxigah}; Florian Cacho {Florian Cacho Dblpeaxbbceh}; Lorena Anghel {Lorena Anghel Dblpbcxbadei}
+SPICE-Level Fault Injection with Likelihood Weighted Random Sampling - A Case Study | Liang Wu {Liang Wu Dblpcaxfcdd}; Saed Abughannam {Saed Abughannam Dblpccbxaffd}; Wolfgang Müller {Wolfgang Müller Dblpmxwmullerd}; Johann-Christoph Scheytt {Johann-Christoph Scheytt Dblphhxjej}; Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}
+Resilient Large-Scale Physical Design | Roman Bazylevych {Roman Bazylevych Dblpdcbxdaga}; Lubov Bazylevych {Lubov Bazylevych Dblpjcxgggg}

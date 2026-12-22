@@ -1,0 +1,53 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,CLEAR: Cross-Layer Exploration for Architecting Resilience,Eric Cheng; Lukasz G. Szafaryn; Shahrzad Mirkhani; Hyungmin Cho; Chen-Yong Cher; Kevin Skadron; Mircea R. Stan; Klas Lilja; Jacob A. Abraham; Pradip Bose; Subhasish Mitra,,,rees2015.txt
+1,2015,paper,Cross-layer Resilience Mechanisms to Protect the Communication Path in Embedded Systems,Tobias Stumpf; Hermann Härtig; Eberle A. Rambo; Rolf Ernst,,,rees2015.txt
+1,2015,paper,Reliability-Aware Task Mapping on Many-Cores with Performance Heterogeneity,Kuan-Hsun Chen; Jian-Jia Chen; Florian Kriebel; Semeen Rehman; Muhammad Shafique; Jörg Henkel,,,rees2015.txt
+1,2015,paper,Providing Flexible and Reliable on-Chip Network Communication with Real-Time Constraints,Eberle A. Rambo; Rolf Ernst,,,rees2015.txt
+1,2015,paper,Reliability and Thermal Challenges in 3D Integrated Embedded Systems,Christian Weis; Matthias Jung; Norbert Wehn,,,rees2015.txt
+1,2015,paper,Improving Code Generation for Software-Based Error Detection,Norman A. Rink; Jerónimo Castrillón,,,rees2015.txt
+1,2015,paper,Resilient System Design through Symbolic Simulation and Online Diagnostics Methods,Thiyagarajan Purusothaman; Carna Radojicic; Christoph Grimm,,,rees2015.txt
+1,2015,paper,Checkpointing Virtualized Mixed-Critical Embedded Systems,Mihalis Psarakis; Aitzan Sari,,,rees2015.txt
+1,2015,paper,Methods of Timing Reliability Improvement for Combinational Blocks in Microelectronics Systems,Sergey Gavrilov; Galina Ivanova,,,rees2015.txt
+1,2015,paper,Bridging the Gap between Probabilistic Safety Analysis and Fault Injection in Virtual Prototypes,Moomen Chaari; Bogdan-Andrei Tabacaru; Wolfgang Ecker; Cristiano Novello; Thomas Kruse,,,rees2015.txt
+1,2015,paper,Using Virtual Platform for Reliability and Robustness Analysis of HW/SW Embedded Systems,Réda Nouacer; Manel Djemal; Smaïl Niar,,,rees2015.txt
+1,2015,paper,Testing the Resilience of Fail-Operational Systems Early On with Non-Intrusive Data Seeding,Joachim Fröhlich; Jelena Frtunikj; Alois C. Knoll,,,rees2015.txt
+1,2015,paper,A HW-dependent Software Model for Cross-Layer Fault Analysis in Embedded Systems,Christian Bartsch; Carlos Villarraga; Dominik Stoffel; Wolfgang Kunz,,,rees2015.txt
+1,2015,paper,Component Fault Localization using Built-In Current Sensors for Error Resilient Computation,Seetal Potluri; Satya Trinadh Adireddy; Siddhant Saraf; Kamakoti Veezhinathan,,,rees2015.txt
+1,2015,paper,Efficient Fault Emulation through Splitting Combinational and Sequential Fault Propagation,Ralph Nyberg; Johann Heyszl; Georg Sigl,,,rees2015.txt
+1,2015,paper,Graph Guided Error Effect Simulation,Jo Laufenberg; Sebastian Reiter; Alexander Viehl; Oliver Bringmann; Wolfgang Rosenstiel,,,rees2015.txt
+1,2015,paper,Towards Generating Test Suites with High Functional Coverage for Error Effect Simulation,Aljoscha Windhorst; Hoang Minh Le; Daniel Große; Rolf Drechsler,,,rees2015.txt
+1,2015,paper,Accurate Cache Vulnerability Modeling in Presence of Protection Techniques,Yohan Ko; Reiley Jeyapaul; Youngbin Kim; Kyoungwoo Lee; Aviral Shrivastava,,,rees2015.txt
+1,2015,paper,On the Correlation of Hardware Faults and Software Errors,Wolfgang Müller; Liang Wu; Johann-Christoph Scheytt; Markus Becker; Sven Schönberg,,,rees2015.txt
+1,2015,paper,Aging Aware Timing Analysis Incorporated Into a Commercial STA Tool,Shushanik Karapetyan; Ulf Schlichtmann,,,rees2015.txt
+1,2015,paper,An FPGA-based Testing Platform for the Validation of Automotive Powertrain ECU,Luca Sterpone; Davide Sabena; Lorenzo Venditti,,,rees2015.txt
+1,2015,paper,Incremental System Design with Cross-Layer Dependency Analysis,Mischa Möstl; Rolf Ernst,,,rees2015.txt
+1,2015,paper,ErrorPro: Software Tool for Stochastic Error Propagation Analysis,Andrey Morozov; Regina Tuk; Klaus Janschek,,,rees2015.txt
+1,2015,paper,Fault Injection in Multi-Domain Physical System Models at Different Levels of Abstraction,Raghavendra Koppak; Oliver Bringmann; Andreas von Schwerin,,,rees2015.txt
+1,2015,paper,Comparison of Different Fault-Injection Methods into TLM Models,Bogdan-Andrei Tabacaru; Moomen Chaari; Wolfgang Ecker; Thomas Kruse; Cristiano Novello,,,rees2015.txt
+2,2017,session,Keynote Address,,,,rees2017.txt
+2,2017,keynote,Multi-Layer-Resilience: The Need for Discipline,Wolfgang Ecker,Keynote Address,,rees2017.txt
+2,2017,session,Resilient Systems Designs I,,,,rees2017.txt
+2,2017,paper,Introducing Fault Tolerance to the Regularity-Based Resource Partition Model,Darrell Knape; Albert M. K. Cheng; Yu Li,Resilient Systems Designs I,,rees2017.txt
+2,2017,paper,Architecting Resilient IoT Systems,Kemal A. Delic; David M. Penkler,Resilient Systems Designs I,,rees2017.txt
+2,2017,paper,Utilization of Memristor Variability Towards Brain-Inspired Resilient Computing,Rawan Naous; Khaled Nabil Salama,Resilient Systems Designs I,,rees2017.txt
+2,2017,paper,flexMEDiC: flexible Memory Error Detection by Combined Data Encoding and Duplication,Norman A. Rink; Jerónimo Castrillón,Resilient Systems Designs I,,rees2017.txt
+2,2017,session,Invited Industrial Talks - Resilient Systems in Practise,,,,rees2017.txt
+2,2017,invited,Novel ISO26262 Compliant Architecture for Advanced Driver Assistance Systems,Luc van Dijk,Invited Industrial Talks - Resilient Systems in Practise,,rees2017.txt
+2,2017,invited,Design-for-Resiliency in Dynamically Power Managed Systems,Liangzhen Lai,Invited Industrial Talks - Resilient Systems in Practise,,rees2017.txt
+2,2017,session,Resilient Systems Design II,,,,rees2017.txt
+2,2017,paper,Correction of Transient Faults by Rollback with Low Overhead for Microcontrollers,Felix Mühlbauer; Mario Schölzel,Resilient Systems Design II,,rees2017.txt
+2,2017,paper,Prototyping Resilient Processing Cores in Workcraft,Georgy Lukyanov; Alessandro de Gennaro; Andrey Mokhov; Paulius Stankaitis; Maxim Rykunov,Resilient Systems Design II,,rees2017.txt
+2,2017,paper,Increasing the Robustness of Digital Circuits with Ring Oscillator Clocks,Lucas Machado; Jordi Cortadella; Antoni Roca Perez,Resilient Systems Design II,,rees2017.txt
+2,2017,session,Invited Industrial Talks - Resilient Design Tools and Methods,,,,rees2017.txt
+2,2017,invited,Simultaneous Measurement of Defect Coverage and Tolerance in AMS ICs for ISO26262,Stephen Sunter,Invited Industrial Talks - Resilient Design Tools and Methods,,rees2017.txt
+2,2017,invited,Error Effect Simulation for Automotive using SystemC Virtual Prototypes,Andreas Mauderer,Invited Industrial Talks - Resilient Design Tools and Methods,,rees2017.txt
+2,2017,session,Fault Injection Automation,,,,rees2017.txt
+2,2017,paper,An Automatic Injection Framework for Safety Assessements of Embedded Software Binaries,Peer Adelt; Bastian Koppelmann; Bernd Kleinjohann; Johann-Christoph Scheytt,Fault Injection Automation,,rees2017.txt
+2,2017,paper,Revisiting Symbolic Software-implemented Fault Injection,Hoang Minh Le; Vladimir Herdt; Daniel Große; Rolf Drechsler,Fault Injection Automation,,rees2017.txt
+2,2017,paper,Constraining Graph-based Test Case Generation by Fitness Landscaping,Stefan Mueller; Jo Laufenberg; Joachim Gerlach; Thomas Kropf; Oliver Bringmann,Fault Injection Automation,,rees2017.txt
+2,2017,paper,"Closing the Gap Between FMEDA, FTA and Simulation Based Fault Injection at System Level",Adam Himmelsbach; Sebastian Reiter; Alexander Viehl; Oliver Bringmann; Wolfgang Rosenstiel,Fault Injection Automation,,rees2017.txt
+2,2017,session,Resilient Circuit Analysis,,,,rees2017.txt
+2,2017,paper,Fault Injection Campaigns in Multi-Domain Virtual Prototypes,Raghavendra Koppak; Oliver Bringmann; Andreas von Schwerin,Resilient Circuit Analysis,,rees2017.txt
+2,2017,paper,Workload Dependent Aged Circuit Reliability Analysis,Ajith Sivadasan; Armelle Notin; Vincent Huard; Etienne Maurin; Florian Cacho; Lorena Anghel,Resilient Circuit Analysis,,rees2017.txt
+2,2017,paper,SPICE-Level Fault Injection with Likelihood Weighted Random Sampling - A Case Study,Liang Wu; Saed Abughannam; Wolfgang Müller; Johann-Christoph Scheytt; Wolfgang Ecker,Resilient Circuit Analysis,,rees2017.txt
+2,2017,paper,Resilient Large-Scale Physical Design,Roman Bazylevych; Lubov Bazylevych,Resilient Circuit Analysis,,rees2017.txt
