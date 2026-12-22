@@ -1,0 +1,4 @@
+# One row per edition of REES. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2015	1	esweek	October 8, 2015	Amsterdam, The Netherlands	https://www.edacentrum.de/rees-2015
+2	2017	2	date	March 31, 2017	Lausanne, Switzerland	https://past.date-conference.com/date17/conference/workshop-w05
